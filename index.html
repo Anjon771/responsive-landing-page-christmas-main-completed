@@ -1,26 +1,61 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Christmas Gift | Twenty-four windows</title>
-<meta name="description" content="A tall house with 24 windows. Open one a day, or all of them tonight, and write a gift tag behind the last.">
+<script>document.documentElement.classList.add("js")</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Christmas Gift | Wrapped for you</title>
+<meta name="description" content="A Christmas gift shop page where a present is wrapped as you scroll, with decorations to buy and a basket.">
 <link rel="icon" href="img/box.webp">
-<link rel="preload" href="fonts/head.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="snow" aria-hidden="true"><i></i><i></i><i></i></div>
-<header><h1>Twenty-four windows</h1><p>Open one a day until Christmas, or all of them tonight. <span id="left"></span></p></header>
-<main class="house">
-  <div class="roof" aria-hidden="true"><i class="chim"></i><i class="tri"></i><i class="round"></i></div>
-  <div class="wall" id="wall"><button type="button" class="win" data-i="0" aria-expanded="false" aria-label="Window 1"><span class="in"><b>Bake</b></span><i class="l"></i><i class="r"></i><em>1</em></button><button type="button" class="win" data-i="1" aria-expanded="false" aria-label="Window 2"><span class="in"><img src="img/tree.webp" alt="" loading="lazy"></span><i class="l"></i><i class="r"></i><em>2</em></button><button type="button" class="win" data-i="2" aria-expanded="false" aria-label="Window 3"><span class="in"><b>Call</b></span><i class="l"></i><i class="r"></i><em>3</em></button><button type="button" class="win" data-i="3" aria-expanded="false" aria-label="Window 4"><span class="in"><img src="img/bell.webp" alt="" loading="lazy"></span><i class="l"></i><i class="r"></i><em>4</em></button><button type="button" class="win" data-i="4" aria-expanded="false" aria-label="Window 5"><span class="in"><img src="img/globe.webp" alt="" loading="lazy"></span><i class="l"></i><i class="r"></i><em>5</em></button><button type="button" class="win" data-i="5" aria-expanded="false" aria-label="Window 6"><span class="in"><b>Walk</b></span><i class="l"></i><i class="r"></i><em>6</em></button><button type="button" class="win" data-i="6" aria-expanded="false" aria-label="Window 7"><span class="in"><img src="img/cane.webp" alt="" loading="lazy"></span><i class="l"></i><i class="r"></i><em>7</em></button><button type="button" class="win" data-i="7" aria-expanded="false" aria-label="Window 8"><span class="in"><b>Soup</b></span><i class="l"></i><i class="r"></i><em>8</em></button><button type="button" class="win" data-i="8" aria-expanded="false" aria-label="Window 9"><span class="in"><b>Card</b></span><i class="l"></i><i class="r"></i><em>9</em></button><button type="button" class="win" data-i="9" aria-expanded="false" aria-label="Window 10"><span class="in"><img src="img/ball.webp" alt="" loading="lazy"></span><i class="l"></i><i class="r"></i><em>10</em></button><button type="button" class="win" data-i="10" aria-expanded="false" aria-label="Window 11"><span class="in"><b>Sing</b></span><i class="l"></i><i class="r"></i><em>11</em></button><button type="button" class="win" data-i="11" aria-expanded="false" aria-label="Window 12"><span class="in"><img src="img/angel.webp" alt="" loading="lazy"></span><i class="l"></i><i class="r"></i><em>12</em></button><button type="button" class="win" data-i="12" aria-expanded="false" aria-label="Window 13"><span class="in"><b>Film</b></span><i class="l"></i><i class="r"></i><em>13</em></button><button type="button" class="win" data-i="13" aria-expanded="false" aria-label="Window 14"><span class="in"><img src="img/share.webp" alt="" loading="lazy"></span><i class="l"></i><i class="r"></i><em>14</em></button><button type="button" class="win" data-i="14" aria-expanded="false" aria-label="Window 15"><span class="in"><b>Socks</b></span><i class="l"></i><i class="r"></i><em>15</em></button><button type="button" class="win" data-i="15" aria-expanded="false" aria-label="Window 16"><span class="in"><img src="img/canes.webp" alt="" loading="lazy"></span><i class="l"></i><i class="r"></i><em>16</em></button><button type="button" class="win" data-i="16" aria-expanded="false" aria-label="Window 17"><span class="in"><b>Photo</b></span><i class="l"></i><i class="r"></i><em>17</em></button><button type="button" class="win" data-i="17" aria-expanded="false" aria-label="Window 18"><span class="in"><img src="img/box.webp" alt="" loading="lazy"></span><i class="l"></i><i class="r"></i><em>18</em></button><button type="button" class="win" data-i="18" aria-expanded="false" aria-label="Window 19"><span class="in"><b>Birds</b></span><i class="l"></i><i class="r"></i><em>19</em></button><button type="button" class="win" data-i="19" aria-expanded="false" aria-label="Window 20"><span class="in"><b>Coat</b></span><i class="l"></i><i class="r"></i><em>20</em></button><button type="button" class="win" data-i="20" aria-expanded="false" aria-label="Window 21"><span class="in"><img src="img/pass.webp" alt="" loading="lazy"></span><i class="l"></i><i class="r"></i><em>21</em></button><button type="button" class="win" data-i="21" aria-expanded="false" aria-label="Window 22"><span class="in"><b>Early</b></span><i class="l"></i><i class="r"></i><em>22</em></button><button type="button" class="win" data-i="22" aria-expanded="false" aria-label="Window 23"><span class="in"><b>Table</b></span><i class="l"></i><i class="r"></i><em>23</em></button><button type="button" class="win" data-i="23" aria-expanded="false" aria-label="Window 24"><span class="in"><img src="img/santa.webp" alt="" loading="lazy"></span><i class="l"></i><i class="r"></i><em>24</em></button></div>
-  <div class="base"><div class="step" aria-hidden="true"><i class="wreath"></i></div></div>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#main"><img src="img/box.webp" alt="" width="326" height="303">Christmas Gift</a>
+  <nav aria-label="Main"><a href="#make">Wrapping</a><a href="#menu">Gifts</a><a href="#about">Giving</a><a href="#find">Dates</a></nav>
+  <button id="open" type="button"></button>
+</div></header>
+<main id="main">
+<section class="hero" id="hero"><div class="stage">
+<div class="sun" aria-hidden="true"></div><div class="snow" aria-hidden="true"></div>
+  <h1><span><i>Someone</i></span> <span><i>is waiting</i></span> <span><i>for this</i></span></h1>
+  <div class="prod"><img src="img/santa.webp" alt="A white glove holding a wrapped present with a red ribbon" width="901" height="779"></div>
+  <img class="bit k1" src="img/ball.webp" alt="" width="220" height="429"><img class="bit k2" src="img/cane.webp" alt="" width="184" height="385">
+  <div class="say"><p>Small presents, wrapped by hand, ready to give.</p><a class="btn" href="#menu">Choose a gift</a></div>
+</div></section>
+
+<section class="make" id="make"><div class="pin"><div class="wrap two">
+  <div class="show" aria-hidden="true"><svg viewBox="0 0 600 600"><g id="gbox"><rect x="110" y="210" width="380" height="330" rx="10" fill="#e9d3b4"/><rect x="110" y="210" width="380" height="60" fill="#cfb48d"/><rect x="90" y="170" width="420" height="80" rx="10" fill="#f4e3ca"/></g><rect id="rv" x="265" y="170" width="70" height="370" fill="#e4283c"/><rect id="rh" x="110" y="350" width="380" height="60" fill="#c71a2f"/><g id="bow"><path d="M300 170C230 60 120 60 130 120s100 60 170 50ZM300 170C370 60 480 60 470 120s-100 60-170 50Z" fill="#e4283c"/><path d="M300 170c-60-60-120-70-125-45s70 45 125 45ZM300 170c60-60 120-70 125-45s-70 45-125 45Z" fill="#a3122a"/><path d="M290 170 220 270l36-6 14 32 40-120ZM310 170l70 100-36-6-14 32-40-120Z" fill="#c71a2f"/><rect x="272" y="142" width="56" height="50" rx="16" fill="#ff5a6b"/></g><g id="gtag"><path d="M330 190 400 330" stroke="#5a0b18" stroke-width="4"/><path d="M352 334l46-34 92 24-30 100-128-32Z" fill="#fff"/><text x="362" y="372" transform="rotate(14 362 372)" font-family="Head" font-size="27" fill="#5a0b18">For you</text></g></svg><img src="img/pass.webp" alt="" width="930" height="430" loading="lazy"></div>
+  <div><h2>How we wrap it</h2><ol id="steps">
+    <li><h3>Pick a strong box</h3><p>Nobody can guess what is in a square box. That is half the fun.</p></li>
+    <li><h3>Ribbon, both ways</h3><p>Real fabric ribbon. It can be ironed and used again next year.</p></li>
+    <li><h3>A bow and a name</h3><p>Write the name first. Four identical boxes at midnight are no joke.</p></li>
+    <li><h3>Hand it over</h3><p>Then watch their face, not your phone.</p></li>
+  </ol></div>
+</div></div></section>
+
+<section class="menu" id="menu"><div class="wrap"><h2 class="rise">Gifts</h2><div id="filter" role="group" aria-label="Filter"></div><ul id="list"></ul></div></section>
+
+<section class="about" id="about"><div class="wrap two">
+  <div><h2 class="rise">The nice part is giving it</h2><p class="rise">Nobody remembers the price in February. They remember that you noticed what they like.</p><p class="rise">So listen in November. People say it out loud all the time.</p></div>
+  <div class="pic2 rise"><img src="img/share.webp" alt="Two hands in red mittens holding a wrapped present" width="823" height="760" loading="lazy"></div>
+</div></section>
+<section class="info" id="find"><div class="wrap two">
+  <div class="pic2 rise"><img src="img/tree.webp" alt="A hand holding a small decorated Christmas tree" width="274" height="420" loading="lazy"></div>
+  <div><h2 class="rise">Order by 20 December</h2><p class="rise">After that it may still arrive in time. It may also arrive on the 27th, and we would rather not promise.</p><p class="rise"><a class="btn" href="#menu">Choose a gift</a></p></div>
+</div></section>
 </main>
-<footer><button type="button" id="shut">Close all the windows</button><p><a href="https://github.com/Anjon771">Redesigned by Anjon</a></p></footer>
-<dialog id="card" aria-labelledby="ct"><img id="ci" alt=""><div><h2 id="ct"></h2><p id="cp"></p>
-<form id="tag" hidden><label>To <input id="to" maxlength="24" autocomplete="off" placeholder="Grandma"></label><label>From <input id="fr" maxlength="24" autocomplete="off" placeholder="Me"></label><p class="tag" id="tagp" aria-live="polite"></p></form>
-<div class="row"><button type="button" id="nx">Next window</button><button type="button" id="cl" class="alt">Back to the house</button></div></div></dialog>
-<script src="script.js"></script>
+<footer>
+<p class="word" aria-hidden="true" style="font-size:min(33vw,540px)"><span style="--i:0">M</span><span style="--i:1">e</span><span style="--i:2">r</span><span style="--i:3">r</span><span style="--i:4">y</span></p><div class="wrap foot"><p>No peeking before the 25th.</p>
+  <p>This is a demo website. Prices and orders are examples.<br>Redesigned by <a href="https://github.com/Anjon771">Anjon</a></p>
+</div></footer>
+<dialog id="cart" aria-labelledby="ct"><h2 id="ct">Your basket</h2><ul id="rows"></ul>
+  <p class="total"><span>Total</span><span id="sum"></span></p>
+  <div class="acts"><button class="btn" id="pay" type="button">Place order</button><button id="shut" type="button">Close</button></div>
+  <p id="done" role="status"></p></dialog>
+<script src="data.js"></script>
+<script src="shop.js"></script>
+<script src="motion.js"></script>
 </body>
 </html>
